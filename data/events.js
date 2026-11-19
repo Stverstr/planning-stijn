@@ -45,6 +45,7 @@ const EVENTS = [
   { start: '2026-11-21', end: '2026-11-21', type: 'avond',      wie: 'marijke', title: 'Etentje Les Plouques', icon: '🍽️', who: 'Marijke' },
   { start: '2026-11-23', end: '2026-11-23', type: 'overig',     wie: 'stijn',   title: 'Living-plan bekijken bij de architect', icon: '📐', who: 'Stijn', note: 'Gent' },
   { start: '2026-11-26', end: '2026-11-26', type: 'avond',      wie: 'samen',   title: 'Comedyavond Vierhoek', icon: '🎤', who: 'Stijn & Marijke', time: '20:00', voorlopig: true },
+  { start: '2026-11-28', end: '2026-11-28', type: 'overig',     wie: 'marijke', title: 'Begrafenis', icon: '🕊️', who: 'Marijke', time: '15:00' },
   { start: '2026-11-29', end: '2026-11-29', type: 'overig',     wie: 'marijke', title: 'Activiteit verjaardag pa', icon: '🎂', who: 'Marijke', time: '16:00' },
   { start: '2026-12-03', end: '2026-12-03', type: 'avond',      wie: 'marijke', title: 'Etentje Arca', icon: '🍽️', who: 'Marijke', time: '19:00' },
   { start: '2026-12-05', end: '2026-12-05', type: 'avond',      wie: 'marijke', title: 'Fuif Laurien', icon: '🎉', who: 'Marijke', time: '21:00', note: 'Brussel' },

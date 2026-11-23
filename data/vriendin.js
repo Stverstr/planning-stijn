@@ -53,8 +53,13 @@ const VRIENDIN = {
     //                 week 3-4 papa · herfst papa · Kerst week 1 Marijke, week 2 papa.
     //   Even jaren:   omgekeerd (krokus papa · Pasen week 1 Marijke · aug week 1-2 papa, week 3-4
     //                 Marijke · herfst Marijke · Kerst week 1 papa, week 2 Marijke).
+    // 23 nov 2026: elk jaar, los van de weekverdeling: kerstavond (24 dec) bij David, kerstdag (25 dec)
+    // bij Marijke. Valt 24 dec in een week bij Marijke, dan heeft ze de kinderen tot de middag ('am').
     // --- 2026 (even) ---
-    {start:'2026-12-21', end:'2026-12-27', part:null,   label:'🎄 Kerstvakantie week 1 bij papa'},
+    {start:'2026-12-21', end:'2026-12-23', part:null,   label:'🎄 Kerstvakantie week 1 bij papa'},
+    {start:'2026-12-24', end:'2026-12-24', part:null,   label:'🎄 Kerstavond bij David'},
+    {start:'2026-12-25', end:'2026-12-25', part:'full', label:'🎄 Kerstdag'},
+    {start:'2026-12-26', end:'2026-12-27', part:null,   label:'🎄 Kerstvakantie week 1 bij papa'},
     {start:'2026-12-28', end:'2027-01-03', part:'full', label:'🎄 Kerstvakantie week 2'},
     // 9 nov 2026: weekend 15–17 jan 2027 gewisseld met 22–24 jan. Zo is Marijke vrij in hetzelfde weekend
     // dat Robbe & Lore bij Marlies zijn (wissel in regeling.js) → samen vrij 15–17 jan.
@@ -70,6 +75,8 @@ const VRIENDIN = {
     {start:'2027-08-09', end:'2027-08-16', part:'full', label:'🏖️ Vakantie Cadzand'},
     {start:'2027-08-17', end:'2027-08-29', part:null,   label:'☀️ Zomervakantie bij papa'},
     {start:'2027-11-01', end:'2027-11-07', part:null,   label:'🍂 Herfstvakantie bij papa'},
+    {start:'2027-12-24', end:'2027-12-24', part:null,   label:'🎄 Kerstavond bij David'},
+    {start:'2027-12-25', end:'2027-12-25', part:'full', label:'🎄 Kerstdag'},
     {start:'2027-12-27', end:'2028-01-02', part:'full', label:'🎄 Kerstvakantie week 1'},
     {start:'2028-01-03', end:'2028-01-09', part:null,   label:'🎄 Kerstvakantie week 2 bij papa'},
     // --- 2028 (even) ---
@@ -79,7 +86,9 @@ const VRIENDIN = {
     {start:'2028-08-07', end:'2028-08-20', part:null,   label:'☀️ Zomervakantie bij papa'},
     {start:'2028-08-21', end:'2028-09-03', part:'full', label:'☀️ Zomervakantie (aug week 3-4)'},
     {start:'2028-10-30', end:'2028-11-05', part:'full', label:'🍂 Herfstvakantie'},
-    {start:'2028-12-25', end:'2028-12-31', part:null,   label:'🎄 Kerstvakantie week 1 bij papa'},
+    {start:'2028-12-24', end:'2028-12-24', part:null,   label:'🎄 Kerstavond bij David'},
+    {start:'2028-12-25', end:'2028-12-25', part:'full', label:'🎄 Kerstdag'},
+    {start:'2028-12-26', end:'2028-12-31', part:null,   label:'🎄 Kerstvakantie week 1 bij papa'},
     {start:'2029-01-01', end:'2029-01-07', part:'full', label:'🎄 Kerstvakantie week 2'},
     // --- 2029 (oneven) ---
     {start:'2029-02-12', end:'2029-02-18', part:'full', label:'💠 Krokusvakantie'},
@@ -88,7 +97,9 @@ const VRIENDIN = {
     {start:'2029-08-06', end:'2029-08-19', part:'full', label:'☀️ Zomervakantie (aug week 1-2)'},
     {start:'2029-08-20', end:'2029-09-02', part:null,   label:'☀️ Zomervakantie bij papa'},
     {start:'2029-10-29', end:'2029-11-04', part:null,   label:'🍂 Herfstvakantie bij papa'},
-    {start:'2029-12-24', end:'2029-12-30', part:'full', label:'🎄 Kerstvakantie week 1'},
+    {start:'2029-12-24', end:'2029-12-24', part:'am',   label:'🎄 Kerstavond bij David'},
+    {start:'2029-12-25', end:'2029-12-25', part:'full', label:'🎄 Kerstdag'},
+    {start:'2029-12-26', end:'2029-12-30', part:'full', label:'🎄 Kerstvakantie week 1'},
     {start:'2029-12-31', end:'2030-01-06', part:null,   label:'🎄 Kerstvakantie week 2 bij papa'},
     // --- 2030 (even) ---
     {start:'2030-03-04', end:'2030-03-10', part:null,   label:'💠 Krokusvakantie bij papa'},
@@ -98,7 +109,10 @@ const VRIENDIN = {
     {start:'2030-08-19', end:'2030-09-01', part:'full', label:'☀️ Zomervakantie (aug week 3-4)'},
     // vanaf hier zijn de vakantiedata berekend (zie INFO_EVENTS in kindregeling/regeling.js)
     {start:'2030-10-28', end:'2030-11-03', part:'full', label:'🍂 Herfstvakantie'},
-    {start:'2030-12-23', end:'2030-12-29', part:null,   label:'🎄 Kerstvakantie week 1 bij papa'},
+    {start:'2030-12-23', end:'2030-12-23', part:null,   label:'🎄 Kerstvakantie week 1 bij papa'},
+    {start:'2030-12-24', end:'2030-12-24', part:null,   label:'🎄 Kerstavond bij David'},
+    {start:'2030-12-25', end:'2030-12-25', part:'full', label:'🎄 Kerstdag'},
+    {start:'2030-12-26', end:'2030-12-29', part:null,   label:'🎄 Kerstvakantie week 1 bij papa'},
     {start:'2030-12-30', end:'2031-01-05', part:'full', label:'🎄 Kerstvakantie week 2'},
     // --- 2031 (oneven) ---
     {start:'2031-02-24', end:'2031-03-02', part:'full', label:'💠 Krokusvakantie'},
@@ -107,7 +121,10 @@ const VRIENDIN = {
     {start:'2031-08-04', end:'2031-08-17', part:'full', label:'☀️ Zomervakantie (aug week 1-2)'},
     {start:'2031-08-18', end:'2031-08-31', part:null,   label:'☀️ Zomervakantie bij papa'},
     {start:'2031-10-27', end:'2031-11-02', part:null,   label:'🍂 Herfstvakantie bij papa'},
-    {start:'2031-12-22', end:'2031-12-28', part:'full', label:'🎄 Kerstvakantie week 1'},
+    {start:'2031-12-22', end:'2031-12-23', part:'full', label:'🎄 Kerstvakantie week 1'},
+    {start:'2031-12-24', end:'2031-12-24', part:'am',   label:'🎄 Kerstavond bij David'},
+    {start:'2031-12-25', end:'2031-12-25', part:'full', label:'🎄 Kerstdag'},
+    {start:'2031-12-26', end:'2031-12-28', part:'full', label:'🎄 Kerstvakantie week 1'},
     {start:'2031-12-29', end:'2032-01-04', part:null,   label:'🎄 Kerstvakantie week 2 bij papa'},
   ],
 

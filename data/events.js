@@ -57,6 +57,7 @@ const EVENTS = [
   { start: '2026-12-19', end: '2026-12-19', type: 'avond',      wie: 'marijke', title: 'Dinner & dance Clash – Les Plouques', icon: '💃', who: 'Marijke', note: 'Merchtem' },
   { start: '2026-12-27', end: '2027-01-03', type: 'trip',       wie: 'marijke', title: 'Malta – St Paul\'s Bay', icon: '🏝️', who: 'Marijke' },
   { start: '2027-01-06', end: '2027-01-06', type: 'avond',      wie: 'samen',   title: 'Kommil Foo', icon: '🎭', who: 'Stijn & Marijke', time: '20:00', note: 'Aalst' },
+  { start: '2027-01-15', end: '2027-01-15', type: 'werk',       wie: 'marijke', title: 'Nieuwjaarsreceptie', icon: '🥂', who: 'Marijke', note: 'Basisschool De Brug' },
   { start: '2027-01-22', end: '2027-01-22', type: 'avond',      wie: 'samen',   title: 'Nieuwjaarsfeest Baroudeurs', icon: '🎉', who: 'Stijn & Marijke', time: '19:30', note: 'Biezemhof, Aalter' },
   { start: '2027-01-27', end: '2027-02-04', type: 'trip',       wie: 'marijke', title: 'Sneeuwklassen De Brug', icon: '🏔️', who: 'Marijke (met het 6e leerjaar)', note: 'wo 27 jan – do 4 feb' },
   { start: '2027-02-20', end: '2027-02-20', type: 'avond',      wie: 'samen',   title: 'Preuteleute', icon: '🎤', who: 'Stijn & Marijke', note: 'Roosdaal' },

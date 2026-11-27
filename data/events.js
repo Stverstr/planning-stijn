@@ -50,6 +50,7 @@ const EVENTS = [
   { start: '2026-12-03', end: '2026-12-03', type: 'avond',      wie: 'marijke', title: 'Etentje Arca', icon: '🍽️', who: 'Marijke', time: '19:00' },
   { start: '2026-12-05', end: '2026-12-05', type: 'avond',      wie: 'marijke', title: 'Fuif Laurien', icon: '🎉', who: 'Marijke', time: '21:00', note: 'Brussel' },
   { start: '2026-12-08', end: '2026-12-08', type: 'avond',      wie: 'stijn',   title: 'Etentje met Michael', icon: '🍽️', who: 'Stijn', note: 'Gent' },
+  { start: '2026-12-09', end: '2026-12-09', type: 'overig',     wie: 'stijn',   title: 'Grote Prijs Mario Colpaert', icon: '🏆', who: 'Stijn (Marijke mag mee)', note: 'Café De Hert', voorlopig: true },
   { start: '2026-12-10', end: '2026-12-10', type: 'werk',       wie: 'marijke', title: 'PV + ouderraad', icon: '💼', who: 'Marijke', time: '19:00', note: 'tot 21:00 · Basisschool De Brug' },
   { start: '2026-12-12', end: '2026-12-12', type: 'avond',      wie: 'samen',   title: 'Die Verdammte Spielerei', icon: '🎭', who: 'Stijn, Marijke & Elien', note: 'CC Westrand Dilbeek' },
   { start: '2026-12-17', end: '2026-12-17', type: 'werk',       wie: 'stijn',   title: 'Myreas Christmas Dinner', icon: '🎄', who: 'Stijn', time: '19:00', note: 'tot 23:00 · de Merode, Brussel' },

@@ -76,6 +76,10 @@ const VRIENDIN = {
     {start:'2027-03-29', end:'2027-04-03', part:null,   label:'🐣 Paasvakantie week 1 bij papa'},
     {start:'2027-04-04', end:'2027-04-04', part:'pm',   label:'🔁 Wissel zo 17u30'},
     {start:'2027-04-05', end:'2027-04-11', part:'full', label:'🐣 Paasvakantie week 2'},
+    // 29 nov 2026: weekend 23–25 apr 2027 gewisseld met 30 apr–2 mei (meidenweekend 23–25 apr).
+    {start:'2027-04-23', end:'2027-04-25', part:null,   label:'Weekend gewisseld'},
+    {start:'2027-04-30', end:'2027-04-30', part:'pm',   label:'Wissel terug'},
+    {start:'2027-05-01', end:'2027-05-02', part:'full', label:'Wissel terug'},
     {start:'2027-08-02', end:'2027-08-08', part:'full', label:'☀️ Zomervakantie (aug week 1)'},
     // 9 nov 2026: vakantie in Cadzand, de kinderen zijn de hele week bij Marijke (valt samen met aug week 2).
     {start:'2027-08-09', end:'2027-08-16', part:'full', label:'🏖️ Vakantie Cadzand'},

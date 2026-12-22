@@ -66,6 +66,7 @@ const EVENTS = [
   { start: '2027-01-20', end: '2027-01-20', type: 'avond',      wie: 'samen',   title: 'Optreden Bart Peeters', icon: '🎸', who: 'Stijn & Marijke', time: '19:00', note: 'AB, Brussel' },
   { start: '2027-01-22', end: '2027-01-22', type: 'avond',      wie: 'samen',   title: 'Nieuwjaarsfeest Baroudeurs', icon: '🎉', who: 'Stijn & Marijke', time: '19:30', note: 'Biezemhof, Aalter' },
   { start: '2027-01-27', end: '2027-02-04', type: 'trip',       wie: 'marijke', title: 'Sneeuwklassen De Brug', icon: '🏔️', who: 'Marijke (met het 6e leerjaar)', note: 'wo 27 jan – do 4 feb' },
+  { start: '2027-01-29', end: '2027-01-29', type: 'avond',      wie: 'stijn',   title: 'WOW – Wonen op de Werf', icon: '🏗️', who: 'Stijn, Robbe & Lore', note: 'save the date, uitnodiging volgt; vanaf na het werk', voorlopig: true },
   { start: '2027-02-20', end: '2027-02-20', type: 'avond',      wie: 'samen',   title: 'Preuteleute', icon: '🎤', who: 'Stijn & Marijke', note: 'Roosdaal' },
   { start: '2027-03-05', end: '2027-03-05', type: 'verjaardag', wie: 'samen',   title: '6 maanden samen', icon: '❤️', who: 'Stijn & Marijke', note: 'daten sinds 5 sep 2026' },
   { start: '2027-03-03', end: '2027-03-07', type: 'trip',       wie: 'samen',   title: 'Shortski Serfaus-Fiss-Ladis', icon: '⛷️', who: 'Stijn & Marijke', note: 'Vaya Ladis Hotel; wo vertrek, do–zo skiën' },

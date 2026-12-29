@@ -68,6 +68,7 @@ const EVENTS = [
   { start: '2027-01-27', end: '2027-02-04', type: 'trip',       wie: 'marijke', title: 'Sneeuwklassen De Brug', icon: '🏔️', who: 'Marijke (met het 6e leerjaar)', note: 'wo 27 jan – do 4 feb' },
   { start: '2027-01-29', end: '2027-01-29', type: 'avond',      wie: 'stijn',   title: 'WOW – Wonen op de Werf', icon: '🏗️', who: 'Stijn, Robbe & Lore', note: 'save the date, uitnodiging volgt; vanaf na het werk', voorlopig: true },
   { start: '2027-02-16', end: '2027-02-16', type: 'avond',      wie: 'samen',   title: 'Electric Callboy', icon: '🎸', who: 'Stijn & Marijke (met Michiel)', time: '20:00', note: 'Forest National, Brussel' },
+  { start: '2027-02-17', end: '2027-02-17', type: 'werk',       wie: 'stijn',   title: 'AI-training P&V', icon: '💼', who: 'Stijn', time: '15:00', note: 'loopt door tot in de avond · kantoor P&V, waarschijnlijk Brussel (nog te bevestigen)' },
   { start: '2027-02-20', end: '2027-02-20', type: 'avond',      wie: 'samen',   title: 'Preuteleute', icon: '🎤', who: 'Stijn & Marijke', note: 'Roosdaal' },
   { start: '2027-03-05', end: '2027-03-05', type: 'verjaardag', wie: 'samen',   title: '6 maanden samen', icon: '❤️', who: 'Stijn & Marijke', note: 'daten sinds 5 sep 2026' },
   { start: '2027-03-03', end: '2027-03-07', type: 'trip',       wie: 'samen',   title: 'Shortski Serfaus-Fiss-Ladis', icon: '⛷️', who: 'Stijn & Marijke', note: 'Vaya Ladis Hotel; wo vertrek, do–zo skiën' },

@@ -69,6 +69,7 @@ const EVENTS = [
   { start: '2027-01-29', end: '2027-01-29', type: 'avond',      wie: 'stijn',   title: 'WOW – Wonen op de Werf', icon: '🏗️', who: 'Stijn, Robbe & Lore', note: 'save the date, uitnodiging volgt; vanaf na het werk', voorlopig: true },
   { start: '2027-01-30', end: '2027-01-30', type: 'avond',      wie: 'stijn',   title: 'Forty & Fabulous – 40ste verjaardagsfeest', icon: '🤠', who: 'Stijn', time: '20:00', note: 'Keustcafé, Itegem · dresscode: cowboy' },
   { start: '2027-02-01', end: '2027-02-01', type: 'avond',      wie: 'stijn',   title: 'Diner met Dimi', icon: '🍽️', who: 'Stijn' },
+  { start: '2027-02-10', end: '2027-02-10', type: 'avond',      wie: 'stijn',   title: 'Afscheidsdrink Sustainability', icon: '🥂', who: 'Stijn' },
   { start: '2027-02-16', end: '2027-02-16', type: 'avond',      wie: 'samen',   title: 'Electric Callboy', icon: '🎸', who: 'Stijn & Marijke (met Michiel)', time: '20:00', note: 'Forest National, Brussel' },
   { start: '2027-02-17', end: '2027-02-17', type: 'werk',       wie: 'stijn',   title: 'AI-training P&V', icon: '💼', who: 'Stijn', time: '15:00', note: 'loopt door tot in de avond · kantoor P&V, waarschijnlijk Brussel (nog te bevestigen)' },
   { start: '2027-02-20', end: '2027-02-20', type: 'avond',      wie: 'samen',   title: 'Preuteleute', icon: '🎤', who: 'Stijn & Marijke', note: 'Roosdaal' },

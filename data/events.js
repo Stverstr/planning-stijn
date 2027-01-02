@@ -89,7 +89,6 @@ const EVENTS = [
   { start: '2027-04-16', end: '2027-04-18', type: 'weekend',    wie: 'samen',   title: 'Amstel Gold Race Valkenburg', icon: '🚴', who: 'Stijn & Marijke', note: 'Thermaetel; tourversie za 17 april' },
   { start: '2027-04-23', end: '2027-04-25', type: 'trip',       wie: 'marijke', title: 'Weekend meiden', icon: '👯‍♀️', who: 'Marijke', note: 'vr 23 – zo 25 april' },
   { start: '2027-05-07', end: '2027-05-07', type: 'weekend',    wie: 'samen',   title: 'Rock Affligem', icon: '🎸', who: 'Marijke (Stijn misschien)', voorlopig: true },
-  { start: '2027-05-08', end: '2027-05-08', type: 'weekend',    wie: 'marijke', title: 'Namiddagrit Kom op tegen Kanker', icon: '🚴', who: 'Marijke', time: '12:00', note: 'Mechelen; tot 20:00' },
   { start: '2027-05-29', end: '2027-05-29', type: 'werk',       wie: 'marijke', title: 'Kruikenburgse feesten', icon: '🎉', who: 'Marijke', note: 'Basisschool De Brug' },
   { start: '2027-06-05', end: '2027-06-12', type: 'trip',       wie: 'stijn',   title: 'Girona Week', icon: '🇪🇸', who: 'Stijn (alleen)' },
   { start: '2027-07-19', end: '2027-07-26', type: 'trip',       wie: 'samen',   title: 'Zomertripje', icon: '☀️', who: 'Stijn & Marijke', voorlopig: true },
